@@ -30,6 +30,10 @@ An optional run without instructions measures what the model already knows.
 Grade actions, artifacts and omissions against the private checks before
 revealing the versions. A paraphrase of a rule alone earns no credit for applying it.
 
+For a handoff, give the next agent only the brief. Ask where it would resume,
+what it would avoid repeating and which actions still need approval. Compare
+its answers with the source session.
+
 ## Example
 
 Suppose a runbook says “After a timeout, retry once for reads. Never retry a write.

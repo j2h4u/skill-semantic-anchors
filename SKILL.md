@@ -1,6 +1,6 @@
 ---
 name: semantic-anchors
-description: Use whenever creating, writing, editing or compressing prompts, instructions, agent skills, README files, AGENTS.md, CLAUDE.md, SKILL.md or any document primarily read by AI agents. Includes system prompts, subagent briefs, tool descriptions, project rules and runbooks. Use semantic anchors even when brevity is not requested.
+description: Use whenever creating, writing, editing or compressing prompts, instructions, agent skills, README files, AGENTS.md, CLAUDE.md, SKILL.md or any document primarily read by AI agents. Also use when preparing a session handoff, transferring context to another agent, or drafting system prompts, subagent briefs, tool descriptions, project rules and runbooks. Use semantic anchors even when brevity is not requested.
 license: LICENSE.md
 ---
 
@@ -18,6 +18,10 @@ content. Write for the intended audience. Keep README files useful to human read
 3. **Preserve control.** Keep must, may and must not distinct. Preserve exact values,
    commands, interfaces, role isolation and stopping conditions. Remove duplication
    without widening scope or weakening a rule. Flag conflicting requirements.
+   - **Session handoffs.** Keep the goal, decisions and reasons, failed attempts
+     worth avoiding, exact work locations, blockers and next authorized step.
+     Distinguish proposed, changed, verified and deployed work. Preserve evidence
+     and approval limits. A prior suggestion grants no permission.
 4. **Defer detail.** Keep essential decisions in the main instructions. Link substantial
    optional detail at the point of use. Preserve working references and entry points.
 5. **Challenge the draft.** When available, have a fresh reader infer actions and
@@ -25,7 +29,7 @@ content. Write for the intended audience. Keep README files useful to human read
    Compare with the brief and source in a normal case and a boundary case.
    Repair omissions and unintended permissions. Preserve unresolved wording or flag missing facts.
 
-Deliver the requested text or edits. For compression tasks, report before/after
+Deliver the requested text or edits. For explicit compression requests, report before/after
 size in the same unit, material omissions, open risks and checks performed.
 No compression quota.
 For requested behavioral comparisons, use [EVALUATION.md](EVALUATION.md).

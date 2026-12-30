@@ -1,6 +1,6 @@
 # Semantic Anchors
 
-An agent skill for writing and refining prompts, skills and instructions.
+An agent skill for writing and refining prompts, skills, instructions and session handoffs.
 
 ## What it does
 
@@ -43,6 +43,8 @@ Hosts with automatic skill selection can pick it up from a writing request.
 You can also invoke it by name.
 
 > Write an AGENTS.md for this project using its build scripts and contribution guide.
+
+> Prepare a handoff so another agent can resume this session in a fresh context.
 
 > Use $semantic-anchors to compress AGENTS.md. Show the proposed rewrite without editing files.
 
