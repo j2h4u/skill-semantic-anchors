@@ -27,7 +27,8 @@ failure paths where mistakes matter. Use disposable fixtures for side effects.
   error or likely misreading it removes. Score precision independently of length.
 - **Ticket decisions.** Give a fresh reader only the result. Ask what can start,
   what blocks merge or deployment, and which observations allow closure.
-  Compare individual cases, expected outcomes and approval boundaries.
+  Score each condition by the action it gates and expected outcome. Check statuses
+  separately against the source, including proposed, completed and verified work.
 - **File integrity.** Check the saved file. Compare frontmatter verbatim unless
   edits were requested. Parse it, validate links, anchors and required table
   fields, and run the relevant format checks. A good paraphrase cannot rescue
@@ -134,3 +135,17 @@ byte-identical. The other two grew (156 → 166 and 239 → 321) with extra
 headings. The latter exposed a missing expected result. A blind reader
 recovered the blocker, three checks, missing expectation and closure rule.
 The extra formatting was unnecessary. Count it as a refinement defect.
+
+## Testing local edits
+
+A full rewrite claimed QA had already supplied screenshots. The ticket required
+QA to show a meeting in May and its absence in June.
+
+We reused five synthetic tickets and one handoff. A fresh GPT-6 Luna editor
+(medium effort) proposed literal replacements for each document. The coordinator
+checked the edits against the source. Independent review caught a handoff edit
+that overstated what was known about staging. We rejected that edit.
+
+Four texts shortened (131 → 105, 156 → 133, 160 → 140, 161 → 147).
+Two stayed byte-identical (43 and 239). Some filler remained.
+Counts measure saved text in `o200k_base` tokens only.

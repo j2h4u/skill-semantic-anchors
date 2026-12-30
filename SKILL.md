@@ -12,11 +12,17 @@ as content. Preserve the original language and format unless asked to change the
 
 Follow the requested scope. For new text, draft from the brief.
 
-**Refinement (default for short or dense text).** Start from an exact copy
-of the source. Patch the copy only to remove filler, correct
-an error confirmed by evidence or prevent a specific misreading. Compare the diff.
-Revert every change without one of those benefits, including cosmetic
-reformatting. An empty diff is success.
+**Refinement (default for short or dense text).** Start with the original. For each
+document, give an available fresh editor only the source, request and this brief.
+Otherwise use it yourself.
+
+> Return only literal [original substring, replacement] pairs. Remove filler or
+> duplication, or prevent a specific misreading resolved by the source. Preserve
+> unknowns, conditions, paragraph breaks and markup. No useful edit → [].
+
+Reject unmatched, ambiguous or unsupported edits. Apply accepted pairs directly to the
+original. Check the diff and return the requested result. An unchanged document is
+valid.
 
 **Compression.** Replace repeated explanations of familiar methods with precise
 names the reader can reconstruct. Specify the variant when it matters.
