@@ -32,4 +32,5 @@ content. Write for the intended audience. Keep README files useful to human read
 Deliver the requested text or edits. For explicit compression requests, report before/after
 size in the same unit, material omissions, open risks and checks performed.
 No compression quota.
-For requested behavioral comparisons, use [EVALUATION.md](EVALUATION.md).
+For compression tests, behavioral comparisons or skill tuning, use
+[EVALUATION.md](EVALUATION.md).
