@@ -149,3 +149,27 @@ that overstated what was known about staging. We rejected that edit.
 Four texts shortened (131 → 105, 156 → 133, 160 → 140, 161 → 147).
 Two stayed byte-identical (43 and 239). Some filler remained.
 Counts measure saved text in `o200k_base` tokens only.
+
+## Real tracker snapshots
+
+By default, test on authorized read-only copies of real tickets from several
+projects. Include clear, ambiguous and repetitive texts. Keep private details
+out of published results. Compare direct editing with assessment before editing
+on identical inputs in fresh contexts. Count missed issues, unnecessary
+proposals and accepted changes separately.
+
+We selected eight tickets from six projects, then added four harder cases.
+Each role used a fresh GPT-6 Luna context at medium effort under a coordinator.
+We tested the steps manually and left the tracker untouched.
+
+- **Direct editing (8ede29e).** On 9 of 12 tickets the editor proposed at
+  least one change whose original substring matched. This counts proposals
+  before review.
+- **Assessment first.** Two tickets went to editing. Both passed independent
+  review, one after correction. Ten stayed unchanged. Some questions required
+  information outside the text. No case warranted compression.
+- **Missed issue.** An independent Terra review of all 12 found one additional
+  ambiguity in a skipped ticket. A separate edit passed review.
+
+These counts describe different stages. They do not measure net savings or
+establish that the first assessment catches every issue.
