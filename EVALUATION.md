@@ -1,6 +1,14 @@
 # Comparing original and compressed instructions
 
-Use this protocol when testing whether a rewrite preserves behavior and saves context.
+For a new document, use the brief as the source of obligations and compare
+drafts from the same brief. For compression, compare the original with the rewrite.
+
+## Check automatic selection
+
+Present realistic requests without naming the skill. Include new prompts,
+README edits and project rules. Pair them with tasks that only read those files
+or execute existing instructions. Record selections, misses and false triggers
+separately from output quality.
 
 ## Before the trial
 
