@@ -14,21 +14,28 @@ For new text, draft from the brief.
 ## Assess existing text before editing
 
 Follow the [independent workflow](references/independent-workflow.md).
-For text, use the researcher, implementer (editor) and acceptance reviewer.
-Each starts in a fresh context. If isolation or delegation is unavailable,
-label self-review and leave independent approval pending.
+For text, use the researcher, adversarial reviewer, implementer (editor) and
+acceptance reviewer. Each starts in a fresh context. If isolation or delegation
+is unavailable, label self-review and leave independent approval pending.
 
-**Diagnose.** Give the researcher only the source, intended use, audience and
-requirements. Withhold the editing request, proposed changes and prior verdicts.
+**Diagnose.** Give the researcher and adversarial reviewer the same source,
+intended use, audience and requirements in parallel fresh assignments. Withhold
+the editing request, proposed changes and prior verdicts from both.
 
 > Assess fitness for the intended use. For each issue quote the passage and explain
 > what a reader might misunderstand, do wrong or miss, or which explanation wastes
 > effort and why. Suggest no solutions. Allow for local style and deliberately open
 > decisions. List gaps the source cannot resolve separately.
 
-**Decide.** The coordinator verifies each consequence against the whole source.
-Check for missed conflicts between distant passages, especially changes in authority,
-status or scope. Report unresolved questions separately. Record the decision.
+Ask the adversarial reviewer to independently trace how a diligent reader could
+follow the text yet do something wrong. Check distant clauses and explicit
+constraints. Quote the passage and explain each concrete consequence. Do not
+force findings or invent requirements.
+
+**Decide.** After both reports, deduplicate findings by consequence and verify
+each objection against the whole source, including counterevidence. One supported
+finding is enough. Agreement alone is not evidence. Report unresolved questions
+separately. Record the decision.
 
 Honor explicit transformations such as conversion or restructuring on their own
 terms. Compress only when requested or within scope. For general improvement requests, choose one path.

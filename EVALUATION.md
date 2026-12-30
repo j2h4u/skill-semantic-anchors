@@ -173,3 +173,20 @@ We tested the steps manually and left the tracker untouched.
 
 These counts describe different stages. They do not measure net savings or
 establish that the first assessment catches every issue.
+
+## Independent checks before editing
+
+Compare the researcher's assessment with the combined findings on the same
+snapshot. Keep the two reports separate until both are complete. Count new
+supported fixes, questions requiring outside evidence, duplicate concerns
+and objections contradicted by the source separately. Check a sample of
+unchanged texts for misses.
+
+We manually ran both roles in fresh GPT-6 Luna contexts at medium effort
+on eight real ticket descriptions from five projects. Seven were new to this
+comparison. We also replayed the missed case above. Both roles found that
+ambiguity on replay. A separate editor proposed a clarification.
+
+The second assessment raised additional questions but yielded no additional
+fix supported by the text alone. This small trial does not establish a higher
+detection rate. We made no changes in the tracker.
