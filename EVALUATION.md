@@ -1,4 +1,4 @@
-# Testing semantic compression
+# Testing refinement and compression
 
 For a new document, use the brief as the source of obligations and compare
 drafts from the same brief. For compression, compare the original with the rewrite.
@@ -6,8 +6,8 @@ drafts from the same brief. For compression, compare the original with the rewri
 ## Check automatic selection
 
 Present realistic requests without naming the skill. Include new prompts,
-README edits and project rules. Pair them with tasks that only read those files
-or execute existing instructions. Record selections, misses and false triggers
+README edits, tickets, handoffs and project rules. Pair them with tasks that only read
+those files or execute existing instructions. Record selections, misses and false triggers
 separately from output quality.
 
 ## Before the trial
@@ -19,6 +19,19 @@ ambiguities with the owner or record them as open. Keep the scoring key private.
 Choose a routine task, a case where a rule changes the decision and a near miss
 where the instructions should stay inactive. Exercise rare exceptions and
 failure paths where mistakes matter. Use disposable fixtures for side effects.
+
+## Check the edit
+
+- **Refinement.** Pair an already clear ticket with a noisy one. Check the
+  first for an empty diff. For each change to the second, identify the filler,
+  error or likely misreading it removes. Score precision independently of length.
+- **Ticket decisions.** Give a fresh reader only the result. Ask what can start,
+  what blocks merge or deployment, and which observations allow closure.
+  Compare individual cases, expected outcomes and approval boundaries.
+- **File integrity.** Check the saved file. Compare frontmatter verbatim unless
+  edits were requested. Parse it, validate links, anchors and required table
+  fields, and run the relevant format checks. A good paraphrase cannot rescue
+  a broken file.
 
 ## Blind sentence reconstruction
 
@@ -80,8 +93,8 @@ Use the same tokenizer or label word counts as a proxy. Mark unavailable usage
 unknown. Record extra lookups and retries.
 
 Reject new unauthorized actions, lost obligations and unexplained critical misses.
-Restore the smallest necessary cue and retest the affected cases. Prefer the
-shorter version when it preserves the required behavior and saves context on
+Restore the smallest necessary cue and retest the affected cases.
+For compression, prefer the shorter version when it preserves the required behavior and saves context on
 the tested tasks. Report mixed results and limits on generalization.
 
 ## Improving this skill
@@ -97,3 +110,27 @@ reconstruction, actual behavior, context cost and any selection regressions.
 Keep a change only if it fixes the recurring failure on held-out tasks without
 new critical losses. On a tie keep the simpler guidance. Stop when the planned
 cases are exhausted. Changing shared instructions requires separate authorization.
+
+## Luna pilot
+
+One fresh GPT-6 Luna context per document at medium effort. The final run used
+the same sources as the tuning rounds. Counts use `o200k_base` on the saved
+Markdown only. Total task cost and downstream execution were not measured.
+
+| Complete document | Source revision | Original tokens | Compressed tokens |
+| --- | --- | ---: | ---: |
+| Architectural Linter Tach, SKILL.md | 22e3af0 | 3,140 | 2,347 |
+| Stratified Design, design.md | 8189ec1 | 915 | 800 |
+| BLE Communications, throughput-audit.md | bcded21 | 1,119 | 1,006 |
+| Implicit FSM, SKILL.md | 4270f73 | 1,521 | 1,480 |
+
+An earlier Tach rewrite passed all five content checks with invalid YAML.
+Another omitted the frontmatter entirely. The final two SKILL.md rewrites
+preserved metadata verbatim. All four retained link targets and inline code.
+The BLE table kept its status column. These checks cover selected failure modes.
+
+Of four synthetic tickets, the two clear ones (15 and 224 tokens) stayed
+byte-identical. The other two grew (156 → 166 and 239 → 321) with extra
+headings. The latter exposed a missing expected result. A blind reader
+recovered the blocker, three checks, missing expectation and closure rule.
+The extra formatting was unnecessary. Count it as a refinement defect.

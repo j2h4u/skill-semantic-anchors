@@ -1,6 +1,6 @@
 # Semantic Anchors
 
-An agent skill for writing and refining prompts, skills, instructions and session handoffs.
+An agent skill for writing and refining prompts, skills, tickets and session handoffs.
 
 ## What it does
 
@@ -11,6 +11,10 @@ and how to check the result.
 For example, a paragraph explaining how to generate inputs and shrink failing
 cases can become “Use property-based testing with shrinking.” The requirement
 “Save the smallest failing case you found as a regression test” stays explicit.
+
+For a short ticket, refinement means removing filler or clearing up a decision.
+A precise ticket can stay exactly as written. Compression helps when a longer
+document spends many words explaining methods its readers already know.
 
 ## Install
 
@@ -43,6 +47,8 @@ Hosts with automatic skill selection can pick it up from a writing request.
 You can also invoke it by name.
 
 > Write an AGENTS.md for this project using its build scripts and contribution guide.
+
+> Refine this issue for the next agent. Keep the scope, evidence and acceptance criteria.
 
 > Prepare a handoff so another agent can resume this session in a fresh context.
 
